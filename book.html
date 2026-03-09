@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Library Project</title>
+  <link rel="stylesheet" href="book.css">
+</head>
+<body>
+
+  <h1>My Library</h1>
+  <button id="newBookBtn">New Book</button>
+
+  <form id="bookForm" class="hidden">
+    <input type="text" id="title" placeholder="Title" required>
+    <input type="text" id="author" placeholder="Author" required>
+    <input type="number" id="pages" placeholder="Pages" required>
+
+    <label>
+      <input type="checkbox" id="read">
+      Read
+    </label>
+
+    <button type="submit">Add Book</button>
+  </form>
+
+  <div id="library"></div>
+
+  <script src="book.js"></script>
+</body>
+</html>
